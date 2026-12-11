@@ -10,15 +10,13 @@
   <img src="https://img.shields.io/docker/v/slatedocs/slate?sort=semver">
 </p>
 
-<p align="center"><b># Knowledge Base </b></p>
+
 
 <p align="center">
   <img src="https://i.imgur.com/EBSeQGz.png" width=450>
 </p>
 
-<div align="center">
-# Test Title Placeholder
-</div>
+<p align="center"><b>NIMPOS</b></p>
 
 
 
