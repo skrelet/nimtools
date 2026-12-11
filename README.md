@@ -1,6 +1,7 @@
 <p align="center">
   <img src="https://i.imgur.com/vZaCl0Z.png" width="50">
 </p>
+
   
 <br>
 <br>
@@ -10,13 +11,9 @@
   <img src="https://img.shields.io/docker/v/slatedocs/slate?sort=semver">
 </p>
 
+<p align="center"><img src="https://i.imgur.com/EBSeQGz.png" width=450></p>
 
 
-<p align="center">
-  <img src="https://i.imgur.com/EBSeQGz.png" width=450>
-</p>
-
-<p align="center"><b>NIMPOS</b></p>
 
 
 
@@ -27,8 +24,8 @@
 
 
 <div align="center">
-
-# Path of Expedition
+  
+# Knowledge Base ALPHA 
 
 ### Live Expedition loot pricing + Runeshape planner for **Path of Exile 2**
 
