@@ -18,6 +18,8 @@
 <p align="center">
   <img src="https://badge.ttsalpha.com/api?icon=mysql&label=MySQL&labelColor=#d1d1d1&iconColor=#fff">
   <img src="https://img.shields.io/docker/v/slatedocs/slate?sort=semver">
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=for-the-badge&logo=windows&logoColor=white" width="12%" >
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=for-the-badge&logo=windows&logoColor=white](https://img.shields.io/badge/License-MIT-2ea043?style=for-the-badge)" width="12%" >
 </p>
 
 
@@ -33,7 +35,7 @@
 
 
 
-
+https://img.shields.io/badge/License-MIT-2ea043?style=for-the-badge
 
 
 
@@ -41,9 +43,9 @@
 
 <div align="center">
 
-### Live Expedition loot pricing + Runeshape planner for **Path of Exile 2**
+### Lorem ipsum dollar set amet
 
-Price your Expedition drops while you run. Plan your Runeshape combos. Never alt-tab again.
+Placeholder text
 
 [![Latest release](https://img.shields.io/github/v/release/iulicafarafrica/PathOfExpedition2?style=for-the-badge&color=c9a227&label=Download)](https://github.com/iulicafarafrica/PathOfExpedition2/releases)
 [![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=for-the-badge&logo=windows&logoColor=white)](#quick-start)
